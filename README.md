@@ -1,16 +1,21 @@
 # 0xPwnd
 
-I build local-first developer tools for inspecting code, logs, and devices. My main projects use JavaScript and Python and run in a browser or at the command line.
+[![Field Notes artwork, an imagined relief study of a catchment](https://0xpwnd69-py.github.io/assets/field-social.jpg)](https://0xpwnd69-py.github.io/)
+
+I build simulations and local-first software that make systems easier to inspect. [Field Notes](https://0xpwnd69-py.github.io/) is where I share the work and the decisions behind it.
+
+## Basinroom
+
+Shape a landscape, compare two versions under the same storm, and follow the water through a synchronized playback and volume ledger. [Open Basinroom](https://0xpwnd69-py.github.io/basinroom/) · [Read the study](https://0xpwnd69-py.github.io/studies/basinroom/) · [Source](https://github.com/0xpwnd69-py/basinroom)
 
 ## Android diagnostics
 
-- **Logwake** compares Android log captures to find failures that appeared or became more frequent. Investigate in the browser or use its CLI as a regression check. [Try the sample](https://0xpwnd69-py.github.io/logwake/) · [Source](https://github.com/0xpwnd69-py/logwake)
-- **Nightwire** manages authorized Android devices over wireless ADB. Export filtered Logcat captures from Nightwire and open them in Logwake. [Source and setup](https://github.com/0xpwnd69-py/Nightwire)
+Capture events from authorized devices with [Nightwire](https://github.com/0xpwnd69-py/Nightwire), then compare two runs in [Logwake](https://0xpwnd69-py.github.io/logwake/). The [case study](https://0xpwnd69-py.github.io/studies/android/) follows the same path from a device capture to an inspectable regression report.
 
-## Developer tools and experiments
+## Dev tools and experiments
 
-- **Warden** scans local files, staged Git changes, and pull requests for secrets. [Install v1.1.0](https://github.com/0xpwnd69-py/warden/releases/tag/v1.1.0)
-- **0xKit** provides 14 browser utilities, including JSON formatting, text diffs, a regex tester, and color tools. [Open 0xKit](https://0xpwnd69-py.github.io/0xkit/)
-- **hex8** runs CHIP-8 programs in the browser and exposes registers, memory, and instructions in a debugger. [Try a cartridge](https://0xpwnd69-py.github.io/hex8/)
+- **Warden** checks local files and Git changes for leaked secrets. [Get Warden](https://github.com/0xpwnd69-py/warden/releases/tag/v1.1.0)
+- **0xKit** keeps everyday formatting, encoding, diffing, and regex tools in the browser. [Open 0xKit](https://0xpwnd69-py.github.io/0xkit/)
+- **hex8** runs CHIP-8 cartridges with a live inspector for registers, memory, and instructions. [Try a cartridge](https://0xpwnd69-py.github.io/hex8/)
 
-[Project portfolio](https://0xpwnd69-py.github.io/)
+[Work index](https://0xpwnd69-py.github.io/#work) · [Contact](https://0xpwnd69-py.github.io/contact/)
